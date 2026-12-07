@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>SharkOS</title>
+        <item>
+            <title>0.1</title>
+            <pubDate>Sun, 06 Dec 2026 19:04:46 -0800</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS_0.1.app.zip" length="1685909" type="application/octet-stream" sparkle:edSignature="XP9VlhUT6Z3iSZJT7cS9bcUbX/8MGTiyuBe26sICJdx+fkXjM0zJTfO19whzsTztmzkX3Q+hmnjdofEkeKzeBQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: oHroCAHQtwEQIvnZB3ljchVaowOeAOE5WMcjydnK2YbXCbsLLgfXiJmS+bKX1Qwk8zxHJ5MgCC/iWPaBEdQBCA==
+length: 1105
+-->
