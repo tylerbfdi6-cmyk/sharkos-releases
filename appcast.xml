@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>SharkOS</title>
         <item>
+            <title>0.3</title>
+            <pubDate>Sun, 06 Dec 2026 20:08:39 -0800</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS_0.3.app.zip" length="2025479" type="application/octet-stream" sparkle:edSignature="ZUjg1MJi77AaDlbKBE5EmBp8StcO6WFo0QSQcwMCanP/W2q9EZl++knHkU9F7PwLtzDuZ7L4q25e23dtWl+yDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS3-2.delta" sparkle:deltaFrom="2" length="356630" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="H8YOkguzFj/xQsPQpOXvVPhWK+zAamPAuROcXIHCuS5zZA1IGQZfJ6/nHBdaw3Zlazw31Jo4NVF6MqpuZmXpDA=="/>
+                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS3-1.delta" sparkle:deltaFrom="1" length="500770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TL9nu8C+qcxaToliK8oEevkzO2j7cfM2+OnbHhqGW5OKVrCVDiKMKyLpI8bfYQtTQtlBfG/t/RHOyC6NpA2aBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2</title>
             <pubDate>Sun, 06 Dec 2026 19:33:21 -0800</pubDate>
             <sparkle:version>2</sparkle:version>
@@ -29,6 +42,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: j7JRE8GRgRxSABFh/BAONp0CEFRDQWNXMfCrxIzgyyPStsgxCtzo3fSvmybdGmkPBJRFyHyAqKCD9F1DGQciBQ==
-length: 2209
+edSignature: UyiN94izFCGbNH0kq9qvua3LSdY26PXHOFBRpqaxJfS5XCelzE0/fVY5kGDJ6Z2FMBnFQ85AKF3q7fhlNZp4BA==
+length: 3708
 -->
