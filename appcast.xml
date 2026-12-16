@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>SharkOS</title>
         <item>
+            <title>0.7.1.27</title>
+            <pubDate>Tue, 15 Dec 2026 19:15:46 -0800</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>0.7.1.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS_0.7.1.27.app.zip" length="5140415" type="application/octet-stream" sparkle:edSignature="IGEW3B+IQSBwu01LgFWlKc3gzv+T49kYLmtpC+d7V2GlJ8TIDWrhGGCk2mex9QmCAYMZ8Uvh40HT/g/db+p0DQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS41-40.delta" sparkle:deltaFrom="40" length="546070" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xnnm+U5A57Qp3iADBMsoQ/o/P+gfwmsNVoVTNBEYt6OxekLZ6clvapYcVg7l8zO4lhBrj2/GxTAKdJL8g65BBg=="/>
+                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS41-39.delta" sparkle:deltaFrom="39" length="570998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CkZOa8CoGpMfYMAqDWznVuuEiq1scvK69g8Zlpy/6uzW0OkorTGYRZFY2Vwfo9wmtOfqIYeeDuDUezPoxv/YCA=="/>
+                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS41-38.delta" sparkle:deltaFrom="38" length="593138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KiMm43q9z07I5Snx1gnuzZzK8Zu8X8/3CyMWuOz/7pRPv+PEBnQXTImJ3EH1TUFfShCa+8+9xD3JOEm3jvr+Aw=="/>
+                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS41-37.delta" sparkle:deltaFrom="37" length="649770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W7abqYDEaaattRnxo58Sebfkeix/k6TJDc/GFAuoS46FNZKgY/r8c1AU7OGpnRNtJMLU0VNEERElb46TI+KSDw=="/>
+                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS41-36.delta" sparkle:deltaFrom="36" length="738846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="57B3BnmW705oYPkVtqGUlmsHnW0NgeB8EvTBRwV1FaXl9lbEUe5jdVsrWhTnDImg4d0DAjLBaO5ONILFlQFaCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.7.1.26</title>
             <pubDate>Tue, 15 Dec 2026 18:46:46 -0800</pubDate>
             <sparkle:version>40</sparkle:version>
@@ -37,25 +53,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS39-33.delta" sparkle:deltaFrom="33" length="966738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sSa1la1hyXP0/bBErhHTDz/fGMX/P4hG67C4seC7U9oFDOMaJXxP1yshbPxdzSCTJDra9/Grlwtzlwl1zkgGBg=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>0.7.1.24</title>
-            <pubDate>Tue, 15 Dec 2026 09:12:16 -0800</pubDate>
-            <sparkle:version>38</sparkle:version>
-            <sparkle:shortVersionString>0.7.1.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS_0.7.1.24.app.zip" length="5098516" type="application/octet-stream" sparkle:edSignature="izTtFBiP8MWBFoa7l4/itNAbmVLbO3iltL4lv8c6ylAEcVxnJZABfKJgpJNzk4kR7VYkrxiOLOl8UIZL4X8HDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS38-37.delta" sparkle:deltaFrom="37" length="552570" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/7LWcZbGRrVY1pTvHbvTFHL40Vc37uFqxc3YNhtpjrrg2jrVvKlfTYx93xj2pUPYOgk/SejWAdYOK27WuLDXAg=="/>
-                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS38-36.delta" sparkle:deltaFrom="36" length="654666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="17O7hQ9YjAKVbUXOJyo7uuVjHFzqmIvbcZOGY980CiF2YD9l1ymEv+BMpv6l+hDcQtw33vr27bTTvbtwRQTjDQ=="/>
-                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS38-35.delta" sparkle:deltaFrom="35" length="819494" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pkSY4t76AhXMNrRLSUXBaabfgvPnd4Osa2XeVV/wS0trAuTdBU3TYiNw0GlinsId+0Z3Z+/kl6jPmAQgpDOfDg=="/>
-                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS38-33.delta" sparkle:deltaFrom="33" length="953778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m0jTmnpARpsBrdSP+iE59Xsys6c4GDtGFoYyZM8lu2BDbl+VEmleya7rQFSpDfxTmMz4XScGzGA0XMv5w26xAw=="/>
-                <enclosure url="https://tylerbfdi6-cmyk.github.io/sharkos-releases/SharkOS38-32.delta" sparkle:deltaFrom="32" length="953746" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kgZxFGHFkyr3eFealRg8GQWpz8S+F7Wd/UinLkCh5dExOpepR/tbcS7YyqrAkd5EI1x41n/t52RqNCGVLhr2Aw=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: BgAzQzPGFztpVAQqQNMuauMxl3i9J30FT1I75MEXcOr09KDtTgtZa5Vku6AyVO98Svv4L1T7HJlJJzXs2WWbBA==
+edSignature: PV7uRPMrMVrCKFOiaPkFv59CzsqsQL4pMe94ed0NJUiZlr/Jl1cf6EGPPj3ASy1l6PwnVwAE2TSUI1zMPdtyBg==
 length: 8504
 -->
